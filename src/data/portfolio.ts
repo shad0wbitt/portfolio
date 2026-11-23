@@ -133,6 +133,35 @@ const publicProjects: Project[] = [
     image: "/images/ai-studio-site.jpg",
     featured: true,
   },
+  {
+    slug: "ushabti",
+    title: "Ushabti",
+    tag: "AI, agents",
+    tagline: "A modular, recipe-driven AI agent harness in Rust",
+    description: [
+      "Ushabti is a composable agent harness: you describe what you want in a recipe.yaml — provider, tools, memory, guardrails, channels, system prompt — and the harness assembles itself from those modules instead of shipping one fixed agent.",
+      "The core is a Rust agent loop with streaming, parallel tool calls, retries and cancellation, over a small set of built-in tools (read_file, edit_file, bash, glob, grep, patch, web_fetch) plus any MCP server reachable over stdio or streamable HTTP, with namespaced tools.",
+      "Approvals live in the core with timeout and deny-by-default, sessions persist in SQLite and resume, and guardrails cover a spend cap and PII redaction. There is a terminal UI in ratatui, a desktop app, and a daemon (harnessd) exposing WebSocket and REST, plus eval replay and regression reports.",
+      "Memory safety, a single static binary, low idle memory and strong typing across CLI, TUI, desktop and daemon are the reasons it is Rust rather than Python. Prebuilt binaries ship with checksums, and it builds from source with cargo.",
+    ],
+    role: "Solo developer",
+    year: "2026",
+    stack: ["Rust", "Tokio", "SQLite", "ratatui", "WebSocket", "MCP"],
+    features: [
+      "Recipe-driven composition: provider, tools, memory, guardrails, channels, prompt",
+      "Agent loop with streaming, parallel tool calls, retries, cancellation",
+      "Built-in tools plus MCP client (stdio and streamable HTTP) with namespaced tools",
+      "Approvals in core with timeout and deny-by-default",
+      "Sessions persisted in SQLite with resume",
+      "Guardrails: spend cap and PII redaction",
+      "Terminal UI, desktop app, and daemon with WebSocket + REST",
+      "Eval replay and regression reports",
+    ],
+    repoUrl: "https://github.com/shad0wbitt/Ushabti",
+    accent: "from-amber-400/40 via-orange-500/20 to-yellow-300/30",
+    image: "/images/ushabti.jpg",
+    featured: true,
+  },
 ];
 
 export const projects: Project[] = [...publicProjects, ...privateProjects];
