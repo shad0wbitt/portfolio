@@ -51,7 +51,7 @@ const Home = () => {
   useSeo({
     title: "shad0wbitt — Software developer in Lahore, Pakistan",
     description:
-      "Abdul Rehman (shad0wbitt) builds web applications and AI systems: FastAPI backends, React interfaces, RAG pipelines and MCP tool servers. Based in Lahore, working remotely.",
+      "Abdul Rehman (shad0wbitt) builds web apps and AI systems with FastAPI, React, RAG and MCP tool servers. Based in Lahore, working remotely.",
     path: "/",
     type: "profile",
     jsonLd: homeSchema,

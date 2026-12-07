@@ -2,50 +2,90 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shad0wbitt.vercel.app/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/services</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/about</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/roomkit</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/voice-engine</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/ai-studio-site</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/ushabti</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/support-inbox-automation</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/mcp-tool-server</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/docs-rag-assistant</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/logistics-client-portal</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://shad0wbitt.vercel.app/work/invoice-reconciliation</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/constructai</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/capitalwise</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/dyeroom</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/nppes-ghl-sync</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/browser-bridge</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/auto-clipper</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/minimax-music</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/hair-color-studio</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://shad0wbitt.vercel.app/work/bitlogicx-support</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

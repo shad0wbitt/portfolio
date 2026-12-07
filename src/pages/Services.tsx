@@ -6,7 +6,7 @@ import { useSeo } from "../lib/seo";
 
 const Services = () => {
   useSeo({
-    title: "Services — automation, AI assistants, pipelines and agents | shad0wbitt",
+    title: "Services — Automation, AI & Data | shad0wbitt",
     description:
       "Workflow automation, AI assistants grounded in your own documents, data pipelines and internal agents — built with Python, FastAPI, React, RAG and MCP.",
     path: "/services",

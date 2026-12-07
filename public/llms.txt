@@ -46,6 +46,13 @@ This site is his portfolio: a short record of the systems he has shipped, the se
 - Stack: React, TypeScript, Vite, Tailwind CSS, React Router
 - Summary: A multi-page portfolio built on an editorial design system: oversized type, a rotating portrait aperture, and surfaces that shift from near-black to lavender on scroll. Gabarito for display, Onest for body, one purple accent, and hairline rules instead of borders. Motion is light and degrades under reduced-motion. The design follows the free Onda template by 8B, rebuilt in React.
 
+### Ushabti — recipe-driven agent harness in Rust
+
+- Detail page: /work/ushabti
+- Source: https://github.com/shad0wbitt/Ushabti
+- Stack: Rust, Tokio, SQLite, ratatui, WebSocket, MCP
+- Summary: A composable agent harness assembled from a recipe.yaml: provider, tools, memory, guardrails, channels and system prompt. Rust agent loop with streaming, parallel tool calls, retries and cancellation; built-in tools plus MCP over stdio and streamable HTTP. Approvals are deny-by-default, sessions persist in SQLite, and guardrails cover a spend cap and PII redaction. Ships as a terminal UI, desktop app and daemon with WebSocket and REST, plus eval replay.
+
 ## Client work under NDA
 
 These are described publicly, but there is no public repository or demo for any of them. Client names are deliberately omitted.
@@ -55,6 +62,17 @@ These are described publicly, but there is no public repository or demo for any 
 - Docs RAG Assistant (/work/docs-rag-assistant): answers policy and product questions from roughly 4,000 pages of internal documentation with inline citations. Layout-aware chunking for PDFs and exports, hybrid retrieval plus reranking, nightly re-index with stale-page pruning. Stack: Python, FastAPI, RAG, pgvector, PostgreSQL.
 - Logistics Client Portal (/work/logistics-client-portal): client-facing shipment tracking and document exchange that replaced a daily flood of status emails, with per-client roles and an audit log. Stack: React, TypeScript, Flask, PostgreSQL.
 - Invoice Reconciliation Pipeline (/work/invoice-reconciliation): scheduled pipeline that extracts supplier invoice line items and matches them against purchase orders and payments, sending anything that does not match to an exception queue with a plain-language reason. Stack: Python, FastAPI, PDF parsing, PostgreSQL.
+- ConstructAI (/work/constructai): Next.js application for construction estimating, planning and build paperwork, with AI assistance over project data. Stack: Next.js, TypeScript, React.
+- CapitalWise (/work/capitalwise): trading desk with TradingView charts, a market wire, an ICT/SMC playbook, a Notion-linked journal and a MetaApi-backed MT5 desk, plus a Python rules bot. Stack: Next.js, TypeScript, Python, MetaApi, Notion.
+- DyeRoom (/work/dyeroom): browser-only wall repainting for room photos using SegFormer-B0 on ONNX Runtime Web and a flood fill clipped to the wall mask; the photo never leaves the device. Stack: Next.js, React, TypeScript, ONNX Runtime Web.
+- NPPES–GHL Sync (/work/nppes-ghl-sync): Python service that polls CMS NPPES weekly files, loads them into PostgreSQL and tracks providers owing a GoHighLevel sync; the GHL client stays in dry-run mode until credentials are set. Stack: Python, PostgreSQL, Docker, systemd.
+- Browser Bridge (/work/browser-bridge): local bridge that drives a real Chromium browser from a chat panel or MCP agent over HTTP, stdio and WebSocket, with 26 shared tools. Stack: Node.js, Chrome Extension, MCP, WebSocket.
+- Auto Clipper (/work/auto-clipper): pipeline that turns a long YouTube video into captioned vertical clips with Voxtral transcription, LLM clip selection, FFmpeg cutting and EBU R128 loudness normalisation. Stack: Python, FFmpeg, Mistral, yt-dlp.
+- MiniMax Music (/work/minimax-music): FastAPI service that expands a prompt and optional rough lyrics into a section plan and returns a WAV song from SGLang-Omni, with a frozen-lyrics guarantee. Stack: Python, FastAPI, OpenRouter, SGLang-Omni.
+- Hair Color Studio (/work/hair-color-studio): Flask app for salon-realistic hair recoloring with SegFormer B2 segmentation, ViTMatte matting and a LAB overlay engine with 72 presets and MongoDB run history. Stack: Python, Flask, PyTorch, MongoDB, Docker.
+- Bitlogicx Support Agent (/work/bitlogicx-support): self-hosted omnichannel support platform with a per-product inbox, help centre, canned responses, auto-assignment and an AgentBot webhook for external AI automation. Stack: Ruby on Rails, PostgreSQL, Redis, Vue 3.
+
+Every detail page above is in /sitemap.xml. Public launches have source or a live URL; NDA projects have neither.
 
 ## Services
 
@@ -92,4 +110,4 @@ These are described publicly, but there is no public repository or demo for any 
 - [GitHub profile](https://github.com/shad0wbitt)
 - [Roomkit live app](https://roomkit.scriptro.com)
 
-Last updated: 2026-11-20 (SEO pass: canonical URLs, per-page titles and descriptions, schema, social cards, security headers)
+Last updated: 2026-12-07 (SEO pass: complete sitemap and work index, corrected title and description lengths, expanded NDA case studies, smaller hero image)

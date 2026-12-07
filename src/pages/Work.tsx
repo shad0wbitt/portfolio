@@ -5,7 +5,7 @@ import { projects } from "../data/portfolio";
 import { SITE_NAME, SITE_URL, useSeo } from "../lib/seo";
 
 const workDescription =
-  "Public launches and client engagements by shad0wbitt: Roomkit, Voice Engine, support inbox automation, RAG assistants, a logistics portal and an invoice reconciliation pipeline.";
+  "Public launches and private client work by shad0wbitt: web apps, RAG assistants, data pipelines and internal tools. Read the case studies.";
 
 const workSchema = {
   "@context": "https://schema.org",
